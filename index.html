@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ежедневник</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="header">
+    <h1 class="app-title">🌿 Мой Ежедневник</h1>
+    <button id="theme-toggle" class="theme-toggle">🌙 Тема</button>
+  </header>
+
+  <main class="container">
+    <section class="task-form">
+      <h2>Добавить задачу</h2>
+      <form id="taskForm">
+        <label for="title">Название задачи </label>
+        <input type="text" id="title" name="title" required placeholder="Например: Купить продукты" />
+
+        <label for="description">Описание</label>
+        <textarea id="description" name="description" placeholder="Дополнительные детали..."></textarea>
+
+        <button type="submit" class="add-btn">Добавить</button>
+      </form>
+    </section>
+
+    <section class="task-list">
+      <h2>Мои задачи</h2>
+      <div id="tasksContainer" class="tasks-grid"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>© 2025 Мой Ежедневник | Разработал Байдин А.Ю.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
